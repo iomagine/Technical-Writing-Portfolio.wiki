@@ -2,6 +2,36 @@
 1. [Introduction](#introduction)
 2. [Unboxing Your Kit](#unboxing-your-kit)
 3. [Assembling Your PCBA](#assembling-your-pcba)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Introduction
 ## Unboxing Your Kit
 ### Preparing Your Work Area
