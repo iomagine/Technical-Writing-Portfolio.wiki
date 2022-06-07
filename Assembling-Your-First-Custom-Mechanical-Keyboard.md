@@ -25,19 +25,19 @@
 ## Introduction
 ---
 ## Unboxing the Keyboard Kit
-### Preparing Your Work Area
-### Checking for Missing Parts
-### Checking for Physical Defects/Damage
-### Checking Your PCB
+### Preparing your work area
+### Checking for missing parts
+### Inspecting parts for physical defects/damage
+### Confirming that the PCB is fully functional
 ---
 ## Assembling the PCBA
-### Two Types of PCBs
-### The Mounting Plate
-### Lubing and Mounting the Stabilizers
-### Attaching the Plate to the PCB
-### Adding Switches to the PCBA
+### Determining whether your PCB is soldered or hotswap
+### Lubing, assembling, and mounting the stabilizers
+### Affixing the plate to the PCB
+### Adding switches to the PCBA
 ---
 ## Preparing the Bottom Case
+### Attaching bump-on feet
 ---
 ## Preparing the Top Case
 ---
