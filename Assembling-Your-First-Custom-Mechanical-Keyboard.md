@@ -9,12 +9,30 @@
 8. [Mounting Keycaps](#mounting-keycaps)
 ---
 ## Introduction
+
+This guide covers all the main steps in the assembly of a custom mechanical keyboard. It is primarily intended for beginners who will be working with a custom kit for the first time. It is not meant to be a replacement for the instructions included with the kit itself, but
+
+### What is a custom mechanical keyboard kit?
+
+A custom kit is
+
 ---
 ## Unboxing the Keyboard Kit
+
+After you receive your custom mechanical keyboard kit, the first thing you need to do is unbox it. This will involve both taking each part out of its physical packaging and making sure everything is ready for use during the assembly.
+
+These are the recommended steps for unboxing your kit:
+
+1. [Prepare a suitable area to lay out the parts and assemble your keyboard.](#preparing-your-work-area)
+2. [Check that there are no missing parts or accessories in your kit.](#checking-for-missing-parts)
+3. [Inspect each piece for factory defects or damage out of the box.](#inspecting-parts-for-factory-defects-or-damage)
+4. [Confirm that the PCB is fully working.](#checking-the-PCB-for-issues)
+
 ### Preparing your work area
 ### Checking for missing parts
-### Inspecting parts for physical defects/damage
-### Confirming that the PCB is fully functional
+### Inspecting parts for factory defects or damage
+### Checking the PCB for Issues
+
 ---
 ## Assembling the PCBA
 ### Determining whether your PCB is soldered or hotswap
