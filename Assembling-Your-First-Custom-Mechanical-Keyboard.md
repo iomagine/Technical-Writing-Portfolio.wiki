@@ -14,7 +14,7 @@ This guide covers all the main steps in the assembly of a *custom mechanical key
 
 ### What is a custom mechanical keyboard?
 
-A custom mechanical keyboard is a mechanical keyboard that is meant to be built by its user and tailored to his or her personal preferences. Unlike pre-built keyboards produced by OEM's, custom mechanical keyboards are often sold as kits that either come completely unbuilt or can easily be disassembled and rebuilt by their users. Some custom kits can be bought in stock from online vendors, like [KBDfans][kbd], [NovelKeys_][nk], and [The Key Company][tkc], but majority of the kits developed by independent designers are limited-run offerings sold via group buy.
+A custom mechanical keyboard is a mechanical keyboard that is meant to be built by its user and tailored to his or her personal preferences. Unlike pre-built keyboards produced by OEMs, custom mechanical keyboards are often sold as kits that either come completely unbuilt or can easily be disassembled and rebuilt by their users. Some custom kits can be bought in stock from online vendors, like [KBDfans][kbd], [NovelKeys_][nk], and [The Key Company][tkc], but majority of the kits developed by independent designers are limited-run offerings sold via group buy.
 
 Because custom mechanical keyboards can vary in material, design, and construction, there will inevitably be differences in how each one is supposed to be built. This guide will cover the most general approach to building a custom mechanical keyboard.
 
@@ -27,7 +27,7 @@ Because custom mechanical keyboards can vary in material, design, and constructi
 
 After you receive your custom mechanical keyboard kit, the first thing you need to do is unbox it. This will involve both taking each part out of its physical packaging and making sure everything is ready for use during the assembly.
 
-These are the recommended steps for unboxing your kit:
+The recommended steps for unboxing your kit are:
 
 1. [Prepare a suitable area to lay out the parts and assemble your keyboard.](#preparing-your-work-area "More details")
 2. [Check that there are no missing parts or accessories in your kit.](#checking-for-missing-parts "More details")
@@ -35,7 +35,34 @@ These are the recommended steps for unboxing your kit:
 4. [Confirm that the PCB is fully working.](#checking-the-PCB-for-issues "More details")
 
 ### Preparing your work area
+
+When unboxing a custom kit, it is usually a good idea to clear a space where you can lay all the components out. This will make it easier to [verify that there are no missing parts](#checking-for-missing-parts "Go to section") and [inspect each piece for defects or damage](#inspecting-parts-for-factory-defects-or-damage "Go to section"). 
+
+Here are a few additional steps you may want to take to prepare for unboxing and/or assembly:
+
+ - Get set up in front of or near your computer to make it easier to refer to resources online.
+ - Lay down a desk pad or work mat to avoid damaging the keyboard parts and your desk.
+ - Set out the tools you will need.
+
+Many custom kits come with all the basic tools you will need for the project. If you plan to further modify your keyboard, however, you will likely need additional tools. Many people also prefer to use their own tools over those that come with the kit.
+
+These are some of the tools you may need to build and/or modify your custom mechanical keyboard:
+
+ - A set of precision screwdrivers
+ - A pair Tweezers (plastic-tipped, if possible)
+ - A box cutter or craft knife
+ - A small brush and a small amount of thick, plastic-safe grease (if you plan to [lube your stabilizers](#lubing-assembling-and-mounting-the-stabilizers))
+ - A switch puller (also called IC extractors)
+ - A keycap puller
+
+Once you have prepared your work area and have all your tools laid out, you can proceed to unboxing your custom kit.
+
 ### Checking for missing parts
+
+To avoid problems during assembly, verify that your custom kit has no missing parts as you unbox it.
+
+Check each piece you take out of the packaging against the list of parts that should be included. Most custom kits will have this list as part of the documentation in the box
+
 ### Inspecting parts for factory defects or damage
 ### Checking the PCB for Issues
 
