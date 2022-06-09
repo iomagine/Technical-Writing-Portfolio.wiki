@@ -55,7 +55,7 @@ These are some of the tools you may need to build and/or modify your custom mech
  - A switch puller (also called IC extractors)
  - A keycap puller
 
-Once you have prepared your work area and have all your tools laid out, you can proceed to unboxing your custom kit.
+Once you have prepared your work area and have all your tools laid out, you can start taking parts out of the packaging.
 
 ### Checking for missing parts
 
