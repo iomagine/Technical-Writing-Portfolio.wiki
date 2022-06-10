@@ -32,14 +32,14 @@ The recommended steps for unboxing your kit are:
 
 1. [Prepare a suitable area to lay out the parts and assemble your keyboard.](#preparing-your-work-area "More details")
 2. [Check that there are no missing parts or accessories in your kit.](#checking-for-missing-parts "More details")
-3. [Inspect each piece for factory defects or damage out of the box.](#inspecting-parts-for-factory-defects-or-damage "More details")
+3. [Inspect each piece for flaws out of the box.](#inspecting-parts-for-flaws "More details")
 4. [Confirm that the PCB is fully working.](#testing-the-pcb "More details")
 
 While you can opt to just take parts out of the packaging during assembly, taking these extra steps will help you avoid issues later on.
 
 ### Preparing your work area
 
-When unboxing a custom kit, it is usually a good idea to clear a space where you can lay all the components out. This will make it easier to [verify that there are no missing parts](#checking-for-missing-parts "Jump to section") and [inspect each piece for defects or damage](#inspecting-parts-for-factory-defects-or-damage "Jump to section"). 
+When unboxing a custom kit, it is usually a good idea to clear a space where you can lay all the components out. This will make it easier to [verify that there are no missing parts](#checking-for-missing-parts "Jump to section") and [check the individual pieces for defects or damage](#inspecting-parts-for-flaws"Jump to section"). 
 
 Here are a few additional steps you may want to take to prepare for unboxing and/or assembly:
 
@@ -80,13 +80,33 @@ To give you a general idea of what you may receive, the following table lists th
   | Switches | Mechanical switches that send keystrokes via the PCB when pressed | Yes | No | Switches are usually only included in themed keyboards and pre-assembled kits |
   | *Modding* accessories | Optional parts for modification or customization | No | No | Examples include dampening material, foam sheets or pads, badges for the top case, and weights for the bottom case
 
-If you find that there are missing parts from your kit, note them down and reach out to your vendor. If everything is accounted for, you can move on to [checking each part for issues](#inspecting-parts-for-factory-defects-or-damage "Jump to section") or [testing your PCB](#testing-the-PCB "Jump to section").
+If you find that there are parts missing from your kit, note them down and reach out to your vendor. If everything is accounted for, you can move on to [checking each part for issues](#inspecting-parts-for-flaws"Jump to section") or [testing your PCB](#testing-the-PCB "Jump to section").
 
-### Inspecting parts for factory defects or damage
+### Inspecting parts for flaws
 
+After unboxing the contents of your custom kit, the next step is to check the parts you received for any flaws.
 
+The parts of your custom kit can arrive with defects or damage for a variety of reasons. Some of the issues you may encounter are:
+
+- Cosmetic imperfections on the bottom and/or top case, such as marks, scratches, and discoloration
+- Excessive warping, cracks, or breaks in any plastic sections or parts
+- Parts not fitting together as they should due to improper manufacturaing tolerances
+- Loose or missing PCB components
+- [Faulty PCBs](#testing-the-PCB "Jump to section")
+
+If you find anything wrong with the parts you received, contact your vendor to ask about your options. Note that some flaws, especially those that are purely cosmetic, might fall under the vendor or manufacturer's acceptable quality standards, in which case you may not be eligible for a refund or replacement.
+
+After checking for physical defects or damage, you should be ready to move on to the next step.
 
 ### Testing the PCB
+
+Testing the 
+
+To test your PCB:
+
+1.  Open [KeyboardTester.com](https://www.keyboardtester.com/  "keyboardtester.com") (or any other site or tool with similar functionality).
+2. Plug in your PCB.
+3. Use a pair of tweezers to bridge the pads or contacts for each switch. If you do not have tweezers, you can use a paperclip that has been bent into the appropriate shape.
 
 ---
 ## Assembling the PCBA
@@ -114,3 +134,6 @@ If you find that there are missing parts from your kit, note them down and reach
 ## Putting the Case Together
 ---
 ## Mounting Keycaps
+
+
+
