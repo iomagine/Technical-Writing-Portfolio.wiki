@@ -1,4 +1,4 @@
-## Table of Contents
+``## Table of Contents
 1. [Introduction](#introduction "Jump to Introduction")
 2. [Unboxing the Keyboard Kit](#unboxing-the-keyboard-kit "Jump to Unboxing the Keyboard Kit")
 3. [Assembling the PCBA](#assembling-the-pcba "Jump to Assembling the PCBA")
