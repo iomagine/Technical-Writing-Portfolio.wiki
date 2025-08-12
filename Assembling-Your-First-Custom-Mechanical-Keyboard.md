@@ -7,7 +7,7 @@
 6. [Mounting the PCBA to the Case](#mounting-the-pcba-to-the-case "Mounting the PCBA to the Case")
 7. [Putting the Case Together](#putting-the-case-together "Jump to Putting the Case Together")
 8. [Mounting Keycaps](#mounting-keycaps "Jump to Mounting Keycaps")
-9. [Testing page](iomagine/Technical-Writing-Portfolio/wiki/Testing-page#the-section "Test this")
+9. [Testing page](https://github.com/iomagine/Technical-Writing-Portfolio/wiki/Testing-page#the-section "Test this")
 
 ---
 ## Introduction
